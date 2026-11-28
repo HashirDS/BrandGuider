@@ -1,0 +1,41 @@
+THREE PROJECTS — HOW TO CONFIGURE (simple)
+
+Install: VS Code, Git, Python 3, Node.js (for Brand Guider), Expo Go on phone.
+
+VS Code: File > Open Folder (one project). Terminal > New Terminal.
+
+1) MRI
+Git: https://github.com/HashirDS/MRI.git
+Folder: D:\Projects\BT
+pip install -r requirements.txt
+cd backend
+python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+Open: http://127.0.0.1:8000
+Login: doctor / doctor123   admin / admin123
+
+2) GiftyGo
+Git: https://github.com/HashirDS/GiftGoy.git
+Folder: D:\Projects\GitGo
+python -m pip install -r requirements.txt
+python run.py
+Open: http://127.0.0.1:5000
+Login: aamna@giftygo.pk / user123   admin@giftygo.pk / admin123
+
+3) Brand Guider
+Git: https://github.com/HashirDS/brandMaker.git
+Folder: D:\Projects\APP\brand-guider
+npm install
+npx expo start
+Computer: http://localhost:8081
+Phone: Expo Go, scan QR in the terminal
+Login: zarish@brandguider.app / User1234
+
+New PC:
+git clone https://github.com/HashirDS/MRI.git
+git clone https://github.com/HashirDS/GiftGoy.git
+git clone https://github.com/HashirDS/brandMaker.git
+
+How-it-works Word files:
+D:\Projects\BT\How_This_Works.docx
+D:\Projects\GitGo\How_This_Works.docx
+D:\Projects\APP\How_This_Works.docx

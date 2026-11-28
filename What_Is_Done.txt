@@ -1,0 +1,23 @@
+WHAT IS COMPLETED (three projects) — simple words
+
+1) MRI Brain Tumor App — COMPLETE (design scope)
+Folder: D:\Projects\BT
+Git: https://github.com/HashirDS/MRI.git
+DONE: doctor/admin login, upload MRI, 4-class result, heat map, PDF, patient tracking ID.
+MODEL: Mobile U-Net on the large Nickparvar set (5,600 train + 1,600 test).
+Classes: No Tumor, Glioma, Meningioma, Pituitary (proposal No Tumor kept; tumor type is named).
+Test: accuracy 77.3% · F1 75.7% · ROC-AUC 94.9% (four classes on 1,600 test images).
+
+2) GiftyGo — ABOUT 70%
+Folder: D:\Projects\GitGo
+Git: https://github.com/HashirDS/GiftGoy.git
+DONE: login, gift brief, Top 5, shop, wishlist if in budget, over-budget notice, admin catalog, logo, Others/Wife, category step, gifts still show at PKR 100–2000.
+NOT YET: payment, order tracking, live maps, live LLM, our margin / sold out.
+
+3) Brand Guider — ABOUT 80%
+Folder: D:\Projects\APP\brand-guider
+Git: https://github.com/HashirDS/brandMaker.git
+DONE: Firebase login + Firestore, brand, plan, stats, local tips, phone alerts when app is closed (Expo local notification on a real phone).
+NOT NEEDED for this FYP: Google Sign-In (email/password is enough; SRS extra).
+NOT IN V1 (SRS): Instagram/LinkedIn APIs (manual type numbers; listed as TBD).
+OPTIONAL later: Gemini/Grok key, APK.

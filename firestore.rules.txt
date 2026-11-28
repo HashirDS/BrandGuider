@@ -1,0 +1,36 @@
+Paste into Firebase Console → Firestore → Rules, then Publish.
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function isAdmin() {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "admin";
+    }
+    function targetIsAdmin(uid) {
+      return get(/databases/$(database)/documents/users/$(uid)).data.role == "admin";
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid);
+      allow update, delete: if (isOwner(uid) && resource.data.disabled != true) || (isAdmin() && !targetIsAdmin(uid));
+      match /{document=**} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow write: if (isOwner(uid) && get(/databases/$(database)/documents/users/$(uid)).data.disabled != true) || (isAdmin() && !targetIsAdmin(uid));
+      }
+    }
+
+    match /authLogs/{id} {
+      allow create: if true;
+      allow read: if isAdmin();
+    }
+  }
+}
