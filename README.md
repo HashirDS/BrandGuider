@@ -106,4 +106,4 @@ npx firebase-tools deploy --only firestore:rules
 
 ## Author
 
-**Asher Mehfooz** ([@HashirDS](https://github.com/HashirDS)). Final Year Project.
+**Asher Mehfooz** ([@HashirDS](https://github.com/HashirDS)).
